@@ -1,0 +1,16 @@
+{"timestamp":"00:00:04.602","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:03:51.355","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:04:47.257","source":"Server","level":"LOG","message":"✓ Finished writing to filesystem cache in 10.9s"}
+{"timestamp":"00:04:54.434","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:05:16.904","source":"Server","level":"LOG","message":"○ Compiling /_not-found/page ..."}
+{"timestamp":"00:05:38.661","source":"Server","level":"LOG","message":"✓ Finished filesystem cache database compaction in 17.2s"}
+{"timestamp":"00:07:22.488","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:11:27.571","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:11:30.192","source":"Browser","level":"WARN","message":"Image with src \"/images/property-1.jpg\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"}
+{"timestamp":"00:11:31.828","source":"Server","level":"WARN","message":"[browser] \"Image with src \\\"/images/property-1.jpg\\\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\\\"eager\\\"` property if this image is above the fold.\\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading\" \"(file://C:/Users/MUKUL/OneDrive/ドキュメント/indvoltcapitalgroup/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)\""}
+{"timestamp":"00:11:31.843","source":"Browser","level":"WARN","message":"Image with src \"/images/property-1.jpg\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"}
+{"timestamp":"00:14:34.694","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:40:22.140","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:46:00.698","source":"Server","level":"LOG","message":"✓ Finished writing to filesystem cache in 11.1s"}
+{"timestamp":"00:46:38.730","source":"Server","level":"LOG","message":"✓ Compiled in 9.5s"}
+{"timestamp":"00:57:07.713","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
